@@ -1,0 +1,21 @@
+{
+  "Scout": {
+    "password": "$2b$10$DmSbkfroeCR.kiQiMglbWOq0BqljRIw/MT5.CbQnuGBWg6Va0.u6m"
+  },
+  "scout": {
+    "password": "$2b$10$tzflZ9CzegMKtBUW8CFqFeOy0pPtWGyhSW05Gr23dYstxo4G1PcmG"
+  },
+  "juliovispor": {
+    "password": "$2b$10$7YJrNmlS83RwpBv9XH52C.oyqvEjSCunJPL9T1jt2/cHUVStcoEHq"
+  },
+  "felipe": {
+    "password": "$2b$10$/K3CJgRmRlxKBNuHXzD30O/UUIYweGL/4t3Kcu9IJohEk3U571qla"
+  },
+  "scout12": {
+    "password": "$2b$10$Sgg5TJpDsz8HXvXISBaASONECuPpLJY.veeXwGzbxu9w39Bx2sZhG"
+  },
+  "julio": {
+    "password": "$2b$10$VAYw4fQ58qNTCGQXc6izxOwYNjsi8IWPUX4mFyrG4J5n1btXnb1zq",
+    "isAdmin": false
+  }
+}

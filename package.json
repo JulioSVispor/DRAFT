@@ -1,0 +1,29 @@
+{
+  "name": "draft-fifa-masterleague",
+  "version": "1.0.0",
+  "description": "Projeto para sortear draft de jogadores para campeonato FIFA Master League",
+  "main": "server.js",
+  "scripts": {
+    "build": "cpx \"public/**/*\" dist/public",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "fifa",
+    "draft",
+    "masterleague",
+    "express",
+    "nodejs"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.0",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "cpx": "^1.5.0"
+  }
+}

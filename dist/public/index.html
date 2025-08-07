@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Draft FIFA Master League</title>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#">FIFA Master League Draft</a>
+</nav>
+<div class="container mt-5">
+  <div id="auth-container" class="card p-4 shadow-sm">
+    <h2 class="card-title text-center mb-4">Bem-vindo!</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <h3 class="text-center">Login</h3>
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="login-username"><i class="fas fa-user"></i> Usuário:</label>
+            <input type="text" class="form-control" id="login-username" name="username" required>
+          </div>
+          <div class="form-group">
+            <label for="login-password"><i class="fas fa-lock"></i> Senha:</label>
+            <input type="password" class="form-control" id="login-password" name="password" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-sign-in-alt"></i> Entrar</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <h3 class="text-center">Registrar</h3>
+        <form id="registerForm">
+          <div class="form-group">
+            <label for="register-username"><i class="fas fa-user-plus"></i> Usuário:</label>
+            <input type="text" class="form-control" id="register-username" name="username" required>
+          </div>
+          <div class="form-group">
+            <label for="register-password"><i class="fas fa-lock"></i> Senha:</label>
+            <input type="password" class="form-control" id="register-password" name="password" required>
+          </div>
+          <button type="submit" class="btn btn-secondary btn-block"><i class="fas fa-user-plus"></i> Registrar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div id="draft-container" class="card p-4 shadow-sm" style="display: none;">
+    <h1 class="card-title text-center mb-4">Draft FIFA Master League - 20 Times</h1>
+    <div class="form-group">
+      <label for="team-select"><i class="fas fa-users"></i> Selecione um time:</label>
+      <select id="team-select" class="form-control"></select>
+    </div>
+    <div id="players-container" class="mb-4"></div>
+    <div class="d-flex justify-content-between mb-4">
+      <button id="startBtn" class="btn btn-success btn-lg"><i class="fas fa-play"></i> Iniciar Draft</button>
+      <button id="logoutBtn" class="btn btn-danger btn-lg"><i class="fas fa-sign-out-alt"></i> Sair</button>
+    </div>
+    <div id="resultado" class="mt-4 p-3 bg-light border rounded"></div>
+    <div id="tabela-times" class="mt-4"></div>
+  </div>
+</div>
+<footer class="footer mt-auto py-3 bg-light">
+  <div class="container text-center">
+    <span class="text-muted">© 2025 FIFA Master League Draft. Todos os direitos reservados.</span>
+  </div>
+</footer>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script src="https://cdn.socket.io/4.0.0/socket.io.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
